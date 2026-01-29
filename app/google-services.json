@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "621042639190",
+    "project_id": "agriconnect-ebd86",
+    "storage_bucket": "agriconnect-ebd86.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:621042639190:android:d2ac23775a6811357d76f7",
+        "android_client_info": {
+          "package_name": "com.example.farmerapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "621042639190-p1fnjbjsau5u4aro7ivf7c4ag682et32.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlh0ETuoNWk0_esUTwFXSkxypF-oKg2Pg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "621042639190-p1fnjbjsau5u4aro7ivf7c4ag682et32.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

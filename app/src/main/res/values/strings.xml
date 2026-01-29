@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">AgriConnect</string>
+    <string-array name="crop_types">
+        <item>Wheat</item>
+        <item>Rice</item>
+        <item>Corn</item>
+        <item>Soybean</item>
+
+        <item>Potato</item>
+    </string-array>
+    <string-array name="equipment_types">
+        <item>Tractor</item>
+        <item>Harvester</item>
+        <item>Tiller</item>
+        <item>Sprayer</item>
+        <item>Irrigation Pump</item>
+    </string-array>
+</resources>

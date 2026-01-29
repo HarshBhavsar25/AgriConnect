@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#004D40</color>
+    <color name="gradient_end">#009688</color>
+    <color name="green_primary">#4CAF50</color>
+    <color name="green_dark">#388E3C</color>
+
+
+    <color name="earth_brown">#795548</color>
+    <!-- Component Colors -->
+    <color name="button_color">#00BFA5</color>
+</resources>
