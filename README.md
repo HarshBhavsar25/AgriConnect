@@ -59,9 +59,9 @@ Choose between **Farmer Login** and **User Login** for role-based access.
 ## 🛠️ Technology Stack
 
 - **Frontend:** Android (Java, XML)
-- **Backend:** PHP / MySQL *(or as implemented)*
-- **Database:** MySQL
-- **Tools:** Android Studio, GitHub
+- **Backend:**Firebase Database*
+- **Database:** Firebase Database
+- **Tools:** Android Studio, GitHub , Firebase
 
 ---
 
